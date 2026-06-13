@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi I'm Anil 👋
 
-<!--
-**anilkumarshrestha/anilkumarshrestha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Co-Founder / Product Lead**
 
-Here are some ideas to get you started:
+I build AI-powered products end-to-end: from the messy research problem to the shipped feature people actually use. 5+ years across computer vision, RAG systems, and enterprise fintech software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected writing
+
+- [**VTON-IT** - Virtual Try-On using Image Translation (2023)](https://arxiv.org/pdf/2310.04558v2)
+- Comparison of Virtual Machines and Containers for SMEs (2020)
+
+---
+
+### Contact
+
+[thisisanilks@gmail.com](mailto:thisisanilks@gmail.com)
